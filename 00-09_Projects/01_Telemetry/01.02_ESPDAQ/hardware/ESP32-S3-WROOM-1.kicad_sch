@@ -23597,7 +23597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LHR:Molex MicroSD Card 1040310811"
+		(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
 			(at 266.7 262.56 0)
 			(hide yes)
 			(show_name no)
@@ -26958,9 +26958,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LHR:ESP32S3-WROOM-1U-N16R8"
+		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1U"
 			(at 251.46 83.82 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
