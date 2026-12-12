@@ -7340,7 +7340,7 @@
 				)
 			)
 		)
-		(property "Value" "SDM20U30-7"
+		(property "Value" "RB521SM-30T2R"
 			(at 37.1475 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10798,7 +10798,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SD05C-01F"
+		(property "Value" "SD05-01FTG"
 			(at 57.15 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)

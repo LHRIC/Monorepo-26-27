@@ -4190,7 +4190,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SDM20U30-7"
+		(property "Value" "RB521SM-30T2R"
 			(at 128.27 117.1574 90)
 			(show_name no)
 			(do_not_autoplace no)
