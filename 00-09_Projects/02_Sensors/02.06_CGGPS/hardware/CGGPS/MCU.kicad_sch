@@ -8261,7 +8261,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32F302C8Tx"
+		(property "Value" "STM32F302C8T6"
 			(at 69.4533 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
