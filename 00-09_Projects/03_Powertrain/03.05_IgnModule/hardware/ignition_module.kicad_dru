@@ -1,0 +1,5 @@
+(version 1)
+# 1.60 mm hole radius, assumed 3.20 mm metal radius, provisional 3 mm free gap.
+(rule "IGN to H1-H4 mounting hardware"
+ (condition "A.Type == 'Pad' && A.memberOfFootprint('H?') && B.NetName == 'IGN_*'")
+ (constraint physical_hole_clearance (min 4.60mm)))
