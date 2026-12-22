@@ -1650,7 +1650,7 @@
 		(at 160.5 48.4)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP12"
+		(property "Reference" "IMOSI"
 			(at -0.5 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "31893b83-dbd7-4da3-a847-42e0447d01dc")
@@ -3150,7 +3150,7 @@
 		(at 151.6 96.9)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP9"
+		(property "Reference" "GRTK"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "e82e119e-2069-4314-9960-b68f16ab4652")
@@ -3827,7 +3827,7 @@
 		(at 112.3 49)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP4"
+		(property "Reference" "CANL"
 			(at 0.2 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "f5f307f0-8860-4e79-b00b-5459fd8b824d")
@@ -4734,7 +4734,7 @@
 		(at 160.4 51.8)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP11"
+		(property "Reference" "IMISO"
 			(at -0.4 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "600b99e8-04f8-4222-b561-97703eef8d3a")
@@ -5698,7 +5698,7 @@
 		(at 160.4 55.2)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP13"
+		(property "Reference" "ISCLK"
 			(at -0.4 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "593875f9-bcd8-4c44-84fd-e1c47b8fb878")
@@ -6283,7 +6283,7 @@
 		(at 160.6 79.6)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP6"
+		(property "Reference" "GMOSI"
 			(at -0.6 -1.6 0)
 			(layer "F.SilkS")
 			(uuid "79675684-be54-44ae-94c2-6a6548e6b6d9")
@@ -6394,7 +6394,7 @@
 		(at 115.8 49)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP16"
+		(property "Reference" "PS0"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "d78641ef-1893-456f-ba92-22c16c3edec3")
@@ -8390,7 +8390,7 @@
 		(at 160.6 86.933333)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP7"
+		(property "Reference" "GSCLK"
 			(at -0.6 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "9e190317-10c0-424e-b318-077f82401e1d")
@@ -10304,7 +10304,7 @@
 		(at 112.3 52.7)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP2"
+		(property "Reference" "CANH"
 			(at 0.2 -1.7 0)
 			(layer "F.SilkS")
 			(uuid "5fdbbed1-894b-47a9-a202-c5afd8a5c729")
@@ -10695,7 +10695,7 @@
 		(at 147.2 96.9)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP10"
+		(property "Reference" "GTIME"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "4320a1a3-c1ee-44f0-826e-99b80f809d10")
@@ -11473,7 +11473,7 @@
 		(at 119.6 49)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP15"
+		(property "Reference" "INTN"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "452a50bc-1b13-49d3-a114-f17a1382e9aa")
@@ -12332,7 +12332,7 @@
 		(at 123.3 49)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP14"
+		(property "Reference" "ICSN"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "475238ac-74e7-4b47-af7d-f47555205f00")
@@ -16064,7 +16064,7 @@
 		(at 160.6 90.6)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP8"
+		(property "Reference" "GCSN"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "41ed5fce-9eee-40d3-8038-f505fb0d5da5")
@@ -18157,7 +18157,7 @@
 		(at 160.6 66.1)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP1"
+		(property "Reference" "+5V"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "280f16c1-a234-48cd-a104-956e77c50a07")
@@ -18268,7 +18268,7 @@
 		(at 160.6 75.8)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP3"
+		(property "Reference" "+3V3"
 			(at -0.6 -1.7 0)
 			(layer "F.SilkS")
 			(uuid "a3095c83-eede-4dff-9abb-6e03667df488")
@@ -18837,7 +18837,7 @@
 		(at 160.6 83.266667)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP5"
+		(property "Reference" "GMISO"
 			(at -0.6 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "e103dd81-5e43-453d-ad8c-ce01f6ae9115")
