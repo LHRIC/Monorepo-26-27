@@ -1,0 +1,5 @@
+(version 1)
+(rule "eMMC fanout"
+  (condition "A.intersectsCourtyard('U1') || B.intersectsCourtyard('U1')")
+  (constraint track_width (min 0.09mm) (opt 0.15mm))
+  (constraint clearance (min 0.075mm)))
