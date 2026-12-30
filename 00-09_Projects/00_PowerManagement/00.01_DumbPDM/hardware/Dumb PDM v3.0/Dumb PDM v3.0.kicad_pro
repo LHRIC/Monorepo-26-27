@@ -98,18 +98,6 @@
         [
           "silk_edge_clearance|92350000|160234724|e92f2922-ff43-4989-8f86-5b7a8202fdc8|3167b6d8-7f3f-4026-b84d-aa293d0a3102",
           ""
-        ],
-        [
-          "via_dangling|65050000|113200000|dd84130c-9b39-432c-9034-9da8b51cb82b|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "via_dangling|76060000|125240000|f910fbe4-5c23-4ac5-bf32-f25f81d2d7a3|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "via_dangling|79125000|121600000|c357d234-68ae-436e-86c4-10f894b04211|00000000-0000-0000-0000-000000000000",
-          ""
         ]
       ],
       "meta": {
@@ -187,8 +175,8 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.635,
-        "min_text_thickness": 0.08,
+        "min_text_height": 0.3,
+        "min_text_thickness": 0.05,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
